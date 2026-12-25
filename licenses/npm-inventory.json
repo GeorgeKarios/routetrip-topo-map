@@ -1,0 +1,386 @@
+[
+  {
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "license": "MIT",
+    "repository": "https://github.com/jridgewell/resolve-uri"
+  },
+  {
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/jridgewell/sourcemaps.git"
+  },
+  {
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "license": "MIT",
+    "repository": "git+https://github.com/jridgewell/sourcemaps.git"
+  },
+  {
+    "name": "@mapbox/jsonlint-lines-primitives",
+    "version": "2.0.3",
+    "license": "MIT",
+    "repository": "git://github.com/mapbox/jsonlint.git"
+  },
+  {
+    "name": "@mapbox/point-geometry",
+    "version": "1.1.0",
+    "license": "ISC",
+    "repository": "git@github.com:mapbox/point-geometry.git"
+  },
+  {
+    "name": "@mapbox/tiny-sdf",
+    "version": "2.3.0",
+    "license": "BSD-2-Clause",
+    "repository": "git+https://github.com/mapbox/tiny-sdf.git"
+  },
+  {
+    "name": "@mapbox/unitbezier",
+    "version": "1.0.0",
+    "license": "BSD-2-Clause",
+    "repository": "git@github.com:mapbox/unitbezier.git"
+  },
+  {
+    "name": "@mapbox/vector-tile",
+    "version": "3.0.0",
+    "license": "BSD-3-Clause",
+    "repository": "git+https://github.com/mapbox/vector-tile-js.git"
+  },
+  {
+    "name": "@maplibre/geojson-vt",
+    "version": "6.3.3",
+    "license": "ISC",
+    "repository": "https://github.com/maplibre/geojson-vt"
+  },
+  {
+    "name": "@maplibre/maplibre-gl-style-spec",
+    "version": "26.9.0",
+    "license": "ISC",
+    "repository": "https://github.com/maplibre/maplibre-style-spec"
+  },
+  {
+    "name": "@maplibre/mlt",
+    "version": "1.6.1",
+    "license": "(MIT OR Apache-2.0)",
+    "repository": "https://github.com/maplibre/maplibre-tile-spec"
+  },
+  {
+    "name": "@maplibre/vt-pbf",
+    "version": "4.3.5",
+    "license": "MIT",
+    "repository": "https://github.com/maplibre/vt-pbf"
+  },
+  {
+    "name": "@oxc-project/types",
+    "version": "0.156.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/oxc-project/oxc.git"
+  },
+  {
+    "name": "@playwright/test",
+    "version": "1.65.1",
+    "license": "Apache-2.0",
+    "repository": "git+https://github.com/microsoft/playwright.git"
+  },
+  {
+    "name": "@rolldown/binding-linux-x64-gnu",
+    "version": "1.2.19",
+    "license": "MIT",
+    "repository": "git+https://github.com/rolldown/rolldown.git"
+  },
+  {
+    "name": "@rolldown/pluginutils",
+    "version": "1.1.2",
+    "license": "MIT",
+    "repository": "git+https://github.com/rolldown/plugins.git"
+  },
+  {
+    "name": "@types/chai",
+    "version": "5.2.3",
+    "license": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+  },
+  {
+    "name": "@types/deep-eql",
+    "version": "4.0.2",
+    "license": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+  },
+  {
+    "name": "@types/estree",
+    "version": "1.0.11",
+    "license": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+  },
+  {
+    "name": "@types/geojson",
+    "version": "7946.0.16",
+    "license": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+  },
+  {
+    "name": "@vitest/mocker",
+    "version": "5.1.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/vitest-dev/vitest.git"
+  },
+  {
+    "name": "@vitest/spy",
+    "version": "5.1.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/vitest-dev/vitest.git"
+  },
+  {
+    "name": "assertion-error",
+    "version": "2.0.1",
+    "license": "MIT",
+    "repository": "git@github.com:chaijs/assertion-error.git"
+  },
+  {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "license": "MIT",
+    "repository": "https://github.com/lojjic/bidi-js.git"
+  },
+  {
+    "name": "chai",
+    "version": "6.3.0",
+    "license": "MIT",
+    "repository": "https://github.com/chaijs/chai"
+  },
+  {
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "repository": "git://github.com/lovell/detect-libc.git"
+  },
+  {
+    "name": "earcut",
+    "version": "3.3.0",
+    "license": "ISC",
+    "repository": "git://github.com/mapbox/earcut.git"
+  },
+  {
+    "name": "es-module-lexer",
+    "version": "2.3.2",
+    "license": "MIT",
+    "repository": "git+https://github.com/guybedford/es-module-lexer.git"
+  },
+  {
+    "name": "estree-walker",
+    "version": "3.0.3",
+    "license": "MIT",
+    "repository": "https://github.com/Rich-Harris/estree-walker"
+  },
+  {
+    "name": "expect-type",
+    "version": "1.4.0",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/mmkal/expect-type.git"
+  },
+  {
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/thecodrr/fdir.git"
+  },
+  {
+    "name": "gl-matrix",
+    "version": "3.4.4",
+    "license": "MIT",
+    "repository": "https://github.com/toji/gl-matrix.git"
+  },
+  {
+    "name": "json-stringify-pretty-compact",
+    "version": "4.0.0",
+    "license": "MIT",
+    "repository": "lydell/json-stringify-pretty-compact"
+  },
+  {
+    "name": "kdbush",
+    "version": "4.1.0",
+    "license": "ISC",
+    "repository": "git://github.com/mourner/kdbush.git"
+  },
+  {
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "repository": "https://github.com/parcel-bundler/lightningcss.git"
+  },
+  {
+    "name": "lightningcss-linux-x64-gnu",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "repository": "https://github.com/parcel-bundler/lightningcss.git"
+  },
+  {
+    "name": "magic-string",
+    "version": "1.5.3",
+    "license": "MIT",
+    "repository": "git+https://github.com/made-in-common/magic-string.git"
+  },
+  {
+    "name": "maplibre-contour",
+    "version": "0.1.1",
+    "license": "BSD-3-Clause",
+    "repository": "git+https://github.com/onthegomap/maplibre-contour.git"
+  },
+  {
+    "name": "maplibre-gl",
+    "version": "6.17.0",
+    "license": "BSD-3-Clause",
+    "repository": "https://github.com/maplibre/maplibre-gl-js"
+  },
+  {
+    "name": "minimist",
+    "version": "1.2.8",
+    "license": "MIT",
+    "repository": "git://github.com/minimistjs/minimist.git"
+  },
+  {
+    "name": "murmurhash-js",
+    "version": "1.0.0",
+    "license": "MIT",
+    "repository": "git://github.com/mikolalysenko/murmurhash-js.git"
+  },
+  {
+    "name": "nanoid",
+    "version": "3.3.20",
+    "license": "MIT",
+    "repository": "ai/nanoid"
+  },
+  {
+    "name": "obug",
+    "version": "3.0.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/sxzz/obug.git"
+  },
+  {
+    "name": "pbf",
+    "version": "5.2.1",
+    "license": "BSD-3-Clause",
+    "repository": "git+ssh://git@github.com/mapbox/pbf.git"
+  },
+  {
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "repository": "alexeyraspopov/picocolors"
+  },
+  {
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "repository": "micromatch/picomatch"
+  },
+  {
+    "name": "playwright",
+    "version": "1.65.1",
+    "license": "Apache-2.0",
+    "repository": "git+https://github.com/microsoft/playwright.git"
+  },
+  {
+    "name": "playwright-core",
+    "version": "1.65.1",
+    "license": "Apache-2.0",
+    "repository": "git+https://github.com/microsoft/playwright.git"
+  },
+  {
+    "name": "postcss",
+    "version": "8.5.35",
+    "license": "MIT",
+    "repository": "postcss/postcss"
+  },
+  {
+    "name": "potpack",
+    "version": "2.1.0",
+    "license": "ISC",
+    "repository": "git+https://github.com/mapbox/potpack.git"
+  },
+  {
+    "name": "protocol-buffers-schema",
+    "version": "3.6.1",
+    "license": "MIT",
+    "repository": "https://github.com/mafintosh/protocol-buffers-schema"
+  },
+  {
+    "name": "quickselect",
+    "version": "3.0.0",
+    "license": "ISC",
+    "repository": "github:mourner/quickselect"
+  },
+  {
+    "name": "require-from-string",
+    "version": "2.0.2",
+    "license": "MIT",
+    "repository": "floatdrop/require-from-string"
+  },
+  {
+    "name": "rolldown",
+    "version": "1.2.19",
+    "license": "MIT",
+    "repository": "git+https://github.com/rolldown/rolldown.git"
+  },
+  {
+    "name": "source-map-js",
+    "version": "1.3.0",
+    "license": "BSD-3-Clause",
+    "repository": "7rulnik/source-map-js"
+  },
+  {
+    "name": "std-env",
+    "version": "4.3.0",
+    "license": "MIT",
+    "repository": "unjs/std-env"
+  },
+  {
+    "name": "tinybench",
+    "version": "6.2.6",
+    "license": "MIT",
+    "repository": "tinylibs/tinybench"
+  },
+  {
+    "name": "tinyexec",
+    "version": "1.6.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/tinylibs/tinyexec.git"
+  },
+  {
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "repository": "git+https://github.com/SuperchupuDev/tinyglobby.git"
+  },
+  {
+    "name": "tinyqueue",
+    "version": "3.0.0",
+    "license": "ISC",
+    "repository": "https://github.com/mourner/tinyqueue.git"
+  },
+  {
+    "name": "typescript",
+    "version": "6.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/microsoft/TypeScript.git"
+  },
+  {
+    "name": "vite",
+    "version": "8.3.7",
+    "license": "MIT",
+    "repository": "git+https://github.com/vitejs/vite.git"
+  },
+  {
+    "name": "vitest",
+    "version": "5.1.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/vitest-dev/vitest.git"
+  },
+  {
+    "name": "why-is-node-running",
+    "version": "3.2.1",
+    "license": "MIT",
+    "repository": "https://github.com/mafintosh/why-is-node-running.git"
+  }
+]

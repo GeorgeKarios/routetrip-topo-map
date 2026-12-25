@@ -1,0 +1,15 @@
+[package]
+name = "routetrip-topo-detail"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Optional zoom 12–13 outdoor detail tiles for RouteTrip Topo"
+
+[dependencies]
+axum = { version = "=0.8.9", default-features = false, features = ["http1", "tokio", "json"] }
+tokio = { version = "=1.54.1", features = ["macros", "sync", "fs", "net", "rt-multi-thread", "time"] }
+reqwest = { version = "=0.13.5", default-features = false, features = ["json", "rustls", "gzip"] }
+serde_json = "=1.0.154"
+
+[dev-dependencies]
+futures-util = { version = "=0.3.34", default-features = false, features = ["std"] }

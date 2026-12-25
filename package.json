@@ -1,0 +1,15 @@
+{
+  "name": "routetrip-topo-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "styles": "node scripts/build-style.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run styles && tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run"
+  },
+  "dependencies": { "maplibre-gl": "6.17.0", "maplibre-contour": "0.1.1" },
+  "devDependencies": { "@maplibre/maplibre-gl-style-spec": "26.9.0", "@playwright/test": "1.65.1", "typescript": "6.0.3", "vite": "8.3.7", "vitest": "5.1.0" }
+}

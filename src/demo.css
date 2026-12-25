@@ -1,0 +1,16 @@
+:root { font-family: system-ui, sans-serif; color: #242d29; color-scheme: light; }
+:root[data-theme="dark"] { color: #ece9dc; color-scheme: dark; }
+body { margin: 0; }
+#map { position: fixed; inset: 0; }
+header { position: fixed; z-index: 2; top: 16px; left: 16px; max-width: min(390px, calc(100vw - 100px)); padding: 18px 20px; border-radius: 12px; background: #fffffff0; box-shadow: 0 3px 18px #0002; }
+[data-theme="dark"] header { background: #202a27f2; }
+h1 { margin: 0 0 6px; font-size: 21px; letter-spacing: -.5px; }
+p { font-size: 13px; margin: 8px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+button, select { font: inherit; font-size: 13px; min-height: 36px; border: 1px solid #798b81; border-radius: 7px; padding: 6px 11px; background: transparent; color: inherit; }
+button { cursor: pointer; }
+button[aria-pressed="true"] { background: #266342; color: white; border-color: #266342; }
+button:focus-visible, select:focus-visible { outline: 3px solid #df9335; outline-offset: 3px; }
+#status { max-width: 350px; opacity: .8; font-size: 12px; }
+.maplibregl-ctrl-attrib { font-size: 11px; max-width: min(800px, 85vw); }
+@media (max-width: 600px) { header { padding: 12px; top: 10px; left: 10px; } h1 { font-size: 18px; } }
